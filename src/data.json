@@ -23689,5 +23689,33 @@
     "unspecified": 1723.5727737504872,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1795895996,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#13/47.5674643/35.5955096\">Щербаків</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#13/47.5674643/35.5955096\">Shcherbaky</a>.",
+    "updatedAt": "2026-11-29T22:00:23.608Z",
+    "datetime": "28.11 o 20:59",
+    "status": true,
+    "createdAt": "2026-11-28T19:59:56.000Z",
+    "liberated": 41272.24896818804,
+    "occupied": 73243.82812814413,
+    "unspecified": 1725.7759437708364,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1795989553,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/47.5492277/36.0195784\">Білогір'я</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/47.5492277/36.0195784\">Bilohirya</a>.",
+    "updatedAt": "2026-11-29T22:04:09.307Z",
+    "datetime": "29.11 o 22:59",
+    "status": true,
+    "createdAt": "2026-11-29T21:59:13.000Z",
+    "liberated": 41270.958232946985,
+    "occupied": 73247.78736540636,
+    "unspecified": 1723.1074417500126,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
