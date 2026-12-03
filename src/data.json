@@ -23717,5 +23717,61 @@
     "unspecified": 1723.1074417500126,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1795991463,
+    "description": "Сили Оборони України відновили контроль поблизу <a href=\"https://deepstatemap.live/#14/48.0733774/36.7505540\">Філії</a>.",
+    "descriptionEn": "The Ukrainian Armed Forces have regained control near <a href=\"https://deepstatemap.live/en#14/48.0733774/36.7505540\">Filiya</a>.",
+    "updatedAt": "2026-11-30T07:58:42.002Z",
+    "datetime": "29.11 o 23:31",
+    "status": true,
+    "createdAt": "2026-11-29T22:31:03.000Z",
+    "liberated": 41281.74334737819,
+    "occupied": 73242.76590353271,
+    "unspecified": 1712.758989662772,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796162696,
+    "description": "Ворог просунувся у <a href=\"https://deepstatemap.live/#14/48.4984991/37.7454532\">Костянтинівці</a>.",
+    "descriptionEn": "The enemy has advanced in <a href=\"https://deepstatemap.live/en#14/48.4984991/37.7454532\">Kostiantynivka</a>.",
+    "updatedAt": "2026-12-02T20:44:46.299Z",
+    "datetime": "01.12 o 23:04",
+    "status": true,
+    "createdAt": "2026-12-01T22:04:56.000Z",
+    "liberated": 41281.74334737833,
+    "occupied": 73247.32085599792,
+    "unspecified": 1708.205617866555,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796246221,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/50.3300076/36.2234337\">Козачої Лопані</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/50.3300076/36.2234337\">Kozacha Lopana</a>.",
+    "updatedAt": "2026-12-03T20:18:42.631Z",
+    "datetime": "02.12 o 22:17",
+    "status": true,
+    "createdAt": "2026-12-02T21:17:01.000Z",
+    "liberated": 41279.156367499614,
+    "occupied": 73250.39908747139,
+    "unspecified": 1707.7143662720107,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796329871,
+    "description": "Сили Оборони України здійснили зачистку поблизу <a href=\"https://deepstatemap.live/#13/48.4496974/37.1016816\">Добропілля</a>.",
+    "descriptionEn": "The Ukrainian Defense Forces cleared an area near <a href=\"https://deepstatemap.live/en#13/48.4496974/37.1016816\">Dobropillia</a>.",
+    "updatedAt": "2026-12-03T20:57:34.118Z",
+    "datetime": "03.12 o 21:31",
+    "status": true,
+    "createdAt": "2026-12-03T20:31:11.000Z",
+    "liberated": 41279.156367499614,
+    "occupied": 73249.94188142696,
+    "unspecified": 1682.264790775677,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
