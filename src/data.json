@@ -23787,5 +23787,19 @@
     "unspecified": 1636.9700023981957,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796507524,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#15/48.8507383/37.8815075\">Калеників</a> та <a href=\"https://deepstatemap.live/#15/48.7783453/37.8131788\">Юрківки</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#15/48.8507383/37.8815075\">Kalenyky</a> and <a href=\"https://deepstatemap.live/en#15/48.7783453/37.8131788\">Yurkivka</a>.",
+    "updatedAt": "2026-12-05T22:45:21.041Z",
+    "datetime": "05.12 o 22:52",
+    "status": true,
+    "createdAt": "2026-12-05T21:52:04.000Z",
+    "liberated": 41495.85227533915,
+    "occupied": 73081.86204477874,
+    "unspecified": 1641.2910716487795,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
