@@ -23801,5 +23801,19 @@
     "unspecified": 1641.2910716487795,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796591855,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/47.4775457/35.8374246\">Новоданилівки</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/47.4775457/35.8374246\">Novodanylivka</a>.",
+    "updatedAt": "2026-12-06T21:25:42.655Z",
+    "datetime": "06.12 o 22:17",
+    "status": true,
+    "createdAt": "2026-12-06T21:17:35.000Z",
+    "liberated": 41495.85227533915,
+    "occupied": 73089.67149778947,
+    "unspecified": 1633.4816186378362,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
