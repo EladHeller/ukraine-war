@@ -23815,5 +23815,19 @@
     "unspecified": 1633.4816186378362,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796680688,
+    "description": "Ворог просунувся у <a href=\"https://deepstatemap.live/#14/48.4934278/37.7102265\">Костянтинівці</a>.",
+    "descriptionEn": "The enemy has advanced in <a href=\"https://deepstatemap.live/en#14/48.4934278/37.7102265\">Kostiantynivka</a>.",
+    "updatedAt": "2026-12-08T20:18:43.811Z",
+    "datetime": "07.12 o 22:58",
+    "status": true,
+    "createdAt": "2026-12-07T21:58:08.000Z",
+    "liberated": 41495.85227533915,
+    "occupied": 73091.54071630635,
+    "unspecified": 1637.8293058912927,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
