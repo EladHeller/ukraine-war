@@ -23829,5 +23829,19 @@
     "unspecified": 1637.8293058912927,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796844157,
+    "description": "Сили Оборони України відновили контроль поблизу <a href=\"https://deepstatemap.live/#14/48.0665035/36.7932157\">Філії</a>.",
+    "descriptionEn": "The Ukrainian Armed Forces have regained control of the area near <a href=\"https://deepstatemap.live/en#14/48.0665035/36.7932157\">Filiya</a>.",
+    "updatedAt": "2026-12-09T19:24:46.872Z",
+    "datetime": "09.12 o 20:22",
+    "status": true,
+    "createdAt": "2026-12-09T19:22:37.000Z",
+    "liberated": 41497.99146354828,
+    "occupied": 73091.54071630635,
+    "unspecified": 1632.757094116128,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
