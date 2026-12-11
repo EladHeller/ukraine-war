@@ -23843,5 +23843,19 @@
     "unspecified": 1632.757094116128,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1796934124,
+    "description": "Ворог окупував <a href=\"https://deepstatemap.live/#dl!city!dsm:l:6154\">Білицьке</a> та просунувся поблизу <a href=\"https://deepstatemap.live/#15/48.4070367/37.1443090\">Світлого</a>.",
+    "descriptionEn": "The enemy has occupied <a href=\"https://deepstatemap.live/en#dl!city!dsm:l:6154\">Bilytske</a> and advanced near <a href=\"https://deepstatemap.live/en#15/48.4070367/37.1443090\">Svitle</a>.",
+    "updatedAt": "2026-12-10T22:17:52.431Z",
+    "datetime": "10.12 o 21:22",
+    "status": true,
+    "createdAt": "2026-12-10T20:22:04.000Z",
+    "liberated": 41497.99146354828,
+    "occupied": 73095.09528901699,
+    "unspecified": 1629.2025214055736,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
