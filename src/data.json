@@ -23857,5 +23857,19 @@
     "unspecified": 1629.2025214055736,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1797025553,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/50.3312322/36.2113764\">Козачої Лопані</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/50.3312322/36.2113764\">Kozacha Lopan</a>.",
+    "updatedAt": "2026-12-11T22:21:10.964Z",
+    "datetime": "11.12 o 22:45",
+    "status": true,
+    "createdAt": "2026-12-11T21:45:53.000Z",
+    "liberated": 41479.21964646002,
+    "occupied": 73101.26537118494,
+    "unspecified": 1647.9178699820527,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
