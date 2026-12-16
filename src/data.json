@@ -23885,5 +23885,47 @@
     "unspecified": 1646.3641829321502,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1797183244,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/48.4779775/37.2759140\">Кучерового Яру</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/48.4779775/37.2759140\">Kucheriv Yar</a>.",
+    "updatedAt": "2026-12-14T14:27:56.991Z",
+    "datetime": "13.12 o 18:34",
+    "status": true,
+    "createdAt": "2026-12-13T17:34:04.000Z",
+    "liberated": 41473.10696667861,
+    "occupied": 73106.27456986069,
+    "unspecified": 1650.4014171113056,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1797283670,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#15/48.4863469/37.3130867\">Кучерового Яру</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#15/48.4863469/37.3130867\">Kucheriv Yar</a>.",
+    "updatedAt": "2026-12-14T21:49:17.595Z",
+    "datetime": "14.12 o 22:27",
+    "status": true,
+    "createdAt": "2026-12-14T21:27:50.000Z",
+    "liberated": 41470.54761911731,
+    "occupied": 73107.87528172262,
+    "unspecified": 1659.8834158768063,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1797345575,
+    "description": "Сили Оборони України звільнили <a href=\"https://deepstatemap.live/#14/50.4344385/35.9142205\">Сотницький Козачок</a>.",
+    "descriptionEn": "The Ukrainian Armed Forces have liberated <a href=\"https://deepstatemap.live/en#14/50.4344385/35.9142205\">Sotnytskyi Kozachok</a>.",
+    "updatedAt": "2026-12-15T14:40:09.054Z",
+    "datetime": "15.12 o 15:39",
+    "status": true,
+    "createdAt": "2026-12-15T14:39:35.000Z",
+    "liberated": 41471.9330313073,
+    "occupied": 73106.48986953263,
+    "unspecified": 1659.8834158768063,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
