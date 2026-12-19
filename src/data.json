@@ -23927,5 +23927,19 @@
     "unspecified": 1659.8834158768063,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1797539735,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/48.6303383/37.7646455\">Майського</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/48.6303383/37.7646455\">Mayiske</a>.",
+    "updatedAt": "2026-12-18T14:07:56.010Z",
+    "datetime": "17.12 o 21:35",
+    "status": true,
+    "createdAt": "2026-12-17T20:35:35.000Z",
+    "liberated": 41471.9330313073,
+    "occupied": 73110.59207985185,
+    "unspecified": 1659.5065491176597,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
