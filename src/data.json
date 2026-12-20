@@ -23941,5 +23941,19 @@
     "unspecified": 1659.5065491176597,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1797708718,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/47.7723890/36.1607269\">Добропілля</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/47.7723890/36.1607269\">Dobropillya</a>.",
+    "updatedAt": "2026-12-19T20:17:38.410Z",
+    "datetime": "19.12 o 20:31",
+    "status": true,
+    "createdAt": "2026-12-19T19:31:58.000Z",
+    "liberated": 41471.9330313073,
+    "occupied": 73116.60115084429,
+    "unspecified": 1654.507922270223,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
