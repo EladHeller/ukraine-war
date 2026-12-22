@@ -23955,5 +23955,19 @@
     "unspecified": 1654.507922270223,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1797850118,
+    "description": "Сили Оборони України звільнили <a href=\"https://deepstatemap.live/#dl!city!dsm:l:13061\">Новолюбівку</a>, <a href=\"https://deepstatemap.live/#dl!city!dsm:l:5889\">Іванівку</a>, <a href=\"https://deepstatemap.live/#16/49.0806056/37.9271009\">Білогорівку</a>, <a href=\"https://deepstatemap.live/#dl!city!dsm:l:5913\">Мирне</a> та <a href=\"https://deepstatemap.live/#13/49.1465160/37.8772552\">території</a> поблизу.",
+    "descriptionEn": "The Ukrainian Armed Forces have liberated <a href=\"https://deepstatemap.live/en#dl!city!dsm:l:13061\">Novolubivka</a>, <a href=\"https://deepstatemap.live/en#dl!city!dsm:l:5889\">Ivanivka</a>, <a href=\"https://deepstatemap.live/en#16/49.0806056/37.9271009\">Bilohorivka</a>, <a href=\"https://deepstatemap.live/en#dl!city!dsm:l:5913\">Myrne</a>, and <a href=\"https://deepstatemap.live/en#13/49.1465160/37.8772552\">the surrounding</a> areas.",
+    "updatedAt": "2026-12-21T11:01:05.083Z",
+    "datetime": "21.12 o 11:48",
+    "status": true,
+    "createdAt": "2026-12-21T10:48:38.000Z",
+    "liberated": 41549.74247101166,
+    "occupied": 73030.0898773713,
+    "unspecified": 1663.3074664114151,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
