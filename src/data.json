@@ -23969,5 +23969,19 @@
     "unspecified": 1663.3074664114151,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1798062238,
+    "description": "Ворог просунувся поблизу <a href=\"https://deepstatemap.live/#14/47.5345462/35.9628129\">Білогір'я</a>.",
+    "descriptionEn": "The enemy has advanced near <a href=\"https://deepstatemap.live/en#14/47.5345462/35.9628129\">Bilohirya</a>.",
+    "updatedAt": "2026-12-23T22:28:14.722Z",
+    "datetime": "23.12 o 22:43",
+    "status": true,
+    "createdAt": "2026-12-23T21:43:58.000Z",
+    "liberated": 41549.74247101166,
+    "occupied": 73035.47438950666,
+    "unspecified": 1662.2604138994257,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
