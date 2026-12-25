@@ -23983,5 +23983,19 @@
     "unspecified": 1662.2604138994257,
     "occupiedInRussia": 11.34783013037644,
     "occupiedInRussiaUnspecified": 15.073496432571453
+  },
+  {
+    "id": 1798145897,
+    "description": "Уточнено райони інфільтрації ворога східніше <a href=\"https://deepstatemap.live/#12/48.4818074/37.1955904\">Добропілля</a>.",
+    "descriptionEn": "The area of enemy infiltration on east of <a href=\"https://deepstatemap.live/en#12/48.4818074/37.1955904\">Dobropillya</a> has been claryfied.",
+    "updatedAt": "2026-12-24T20:59:08.522Z",
+    "datetime": "24.12 o 21:58",
+    "status": true,
+    "createdAt": "2026-12-24T20:58:17.000Z",
+    "liberated": 41544.917171876106,
+    "occupied": 73035.47438950666,
+    "unspecified": 1668.5875525303948,
+    "occupiedInRussia": 11.34783013037644,
+    "occupiedInRussiaUnspecified": 15.073496432571453
   }
 ]
